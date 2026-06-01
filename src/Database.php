@@ -38,7 +38,9 @@ class Database
                     PDO::ATTR_EMULATE_PREPARES => false,
                 ]);
 
-                self::$instance = $pdo;
+                self::$instance = $pdo;F
+
+
             } catch (PDOException $e) {
                 die('Erreur connexion DB : ' . $e->getMessage());
             }
